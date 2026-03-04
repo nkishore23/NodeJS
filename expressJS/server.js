@@ -15,6 +15,19 @@ app.get('/fruits', (req, res)=> {
 })
 
 
+app.get('/fruits/:id', (req, res) => {
+    const id = parseInt(req.params.id);
+
+    const fruit = fruits.find(f => f.id === id);
+
+    if(fruit) {
+        res.json(fruit);
+    } else {
+        res.json({message: 'No data found'});
+    }
+});
+
+
 
 
 // create and start a server
