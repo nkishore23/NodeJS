@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Apple",
+    "color": "Red",
+    "price_per_kg": 3.5,
+    "in_stock": true,
+    "origin_country": "USA"
+  },
+  {
+    "id": 2,
+    "name": "Banana",
+    "color": "Yellow",
+    "price_per_kg": 1.8,
+    "in_stock": true,
+    "origin_country": "Ecuador"
+  },
+  {
+    "id": 3,
+    "name": "Orange",
+    "color": "Orange",
+    "price_per_kg": 2.2,
+    "in_stock": false,
+    "origin_country": "Spain"
+  },
+  {
+    "id": 4,
+    "name": "Mango",
+    "color": "Green/Yellow",
+    "price_per_kg": 4,
+    "in_stock": true,
+    "origin_country": "India"
+  },
+  {
+    "id": 5,
+    "name": "Strawberry",
+    "color": "Red",
+    "price_per_kg": 5.5,
+    "in_stock": true,
+    "origin_country": "Mexico"
+  },
+  {
+    "id": 6,
+    "name": "Avocado",
+    "color": "Green",
+    "price_per_kg": 200,
+    "in_stock": true,
+    "origin_country": "America"
+  }
+]
