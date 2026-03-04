@@ -27,6 +27,29 @@ app.get('/fruits/:id', (req, res) => {
     }
 });
 
+app.post('/fruits', (req, res) => {
+    const {name, color, price_per_kg, in_stock, origin_country} = req.body || {};
+
+    if(name === undefined || color===undefined || price_per_kg===undefined || in_stock===undefined || origin_country===undefined) {
+        return res.json({message: 'all fields are required'});
+    }
+
+    const newFruit = {
+        id: fruits.length > 0 ? fruits[fruits.length - 1].id + 1 : 1,
+        name,
+        color,
+        price_per_kg,
+        in_stock,
+        origin_country
+    };
+
+    fruits.push(newFruit);
+
+    fs.writeFileSync('./fruits.json', JSON.stringify(fruits, null, 2));
+
+    res.status(201).json(newFruit);
+})
+
 
 
 
