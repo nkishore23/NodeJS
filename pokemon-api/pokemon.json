@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "name": "Bulbasaur",
+        "color": "Green",
+        "attack": 49
+    },
+    {
+        "id": 4,
+        "name": "Charmander",
+        "color": "Orange",
+        "attack": 52
+    },
+    {
+        "id": 7,
+        "name": "Squirtle",
+        "color": "Blue",
+        "attack": 48
+    },
+    {
+        "id": 25,
+        "name": "Pikachu",
+        "color": "Yellow",
+        "attack": 55
+    },
+    {
+        "id": 39,
+        "name": "Jigglypuff",
+        "color": "Pink",
+        "attack": 45
+    },
+    {
+        "id": 52,
+        "name": "Meowth",
+        "color": "Cream",
+        "attack": 45
+    },
+    {
+        "id": 94,
+        "name": "Gengar",
+        "color": "Purple",
+        "attack": 65
+    },
+    {
+        "id": 133,
+        "name": "Eevee",
+        "color": "Brown",
+        "attack": 55
+    },
+    {
+        "id": 143,
+        "name": "Snorlax",
+        "color": "Dark Blue",
+        "attack": 110
+    },
+    {
+        "id": 150,
+        "name": "Mewtwo",
+        "color": "Purple",
+        "attack": 110
+    }
+]
